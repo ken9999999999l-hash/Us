@@ -1,0 +1,143 @@
+{
+  "portal": "https://developers.redhat.com/",
+  "uiSettings": {
+    "theme": "dark",
+    "accent": "#ee0000",
+    "radius": 14,
+    "blur": 10,
+    "sidebar": "left",
+    "density": "comfortable",
+    "showHeader": true,
+    "showBreadcrumbs": true,
+    "showSearch": true,
+    "showFooter": true,
+    "fontSize": 14,
+    "headingWeight": "600",
+    "showMono": false,
+    "showDesc": true,
+    "showMeta": true,
+    "roleMode": "iam"
+  },
+  "servers": [
+    {
+      "id": "rh-dev-portal",
+      "name": "Red Hat Developer Portal",
+      "category": "Portal & OS",
+      "url": "https://developers.redhat.com/",
+      "auth": "Red Hat Account (Login / Register)",
+      "scope": "both",
+      "rootAction": "Manage org subscriptions & account terms",
+      "iamAction": "Access downloads, learning paths & guides",
+      "purpose": "Primary hub for the Red Hat Developer program, product downloads, project builds, documentation, and guided learning resources.",
+      "enabled": true
+    },
+    {
+      "id": "rh-sandbox",
+      "name": "Developer Sandbox",
+      "category": "Sandbox & Cloud",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "auth": "Red Hat Account (30-Day Trial)",
+      "scope": "iam",
+      "rootAction": "Not required (avoid root for trial work)",
+      "iamAction": "Provision & test OpenShift apps, CLI (oc), labs",
+      "purpose": "Free, self-supported 30-day evaluation environment providing instant cloud access to OpenShift, Dev Spaces, AI, and automation trials.",
+      "enabled": true
+    },
+    {
+      "id": "rh-openshift",
+      "name": "Red Hat OpenShift & Dev Spaces",
+      "category": "Sandbox & Cloud",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "auth": "RH-SSO / Web Console & oc CLI",
+      "scope": "iam",
+      "rootAction": "Cluster-admin break-glass only",
+      "iamAction": "Build, deploy, and scale container workloads in browser VS Code",
+      "purpose": "Kubernetes application platform paired with cloud-based OpenShift Dev Spaces workspaces and certified container images.",
+      "enabled": true
+    },
+    {
+      "id": "rh-openshift-ai",
+      "name": "Red Hat OpenShift AI",
+      "category": "AI & Automation",
+      "url": "https://developers.redhat.com/developer-sandbox/activities",
+      "auth": "RH-SSO / Sandbox Identity",
+      "scope": "iam",
+      "rootAction": "Quota & platform governance",
+      "iamAction": "Develop, train, and serve models with Jupyter, TensorFlow, PyTorch",
+      "purpose": "Integrated AI/ML platform with MLOps tooling, data science pipelines, and model-serving endpoints.",
+      "enabled": true
+    },
+    {
+      "id": "rh-pipelines-serverless",
+      "name": "OpenShift Pipelines & Serverless",
+      "category": "Sandbox & Cloud",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "auth": "RBAC / Service Accounts",
+      "scope": "iam",
+      "rootAction": "Approve pipeline RBAC policies",
+      "iamAction": "Run Tekton CI/CD builds and event-driven serverless apps",
+      "purpose": "Automates container CI/CD pipelines (Tekton) and scales workloads on demand with OpenShift Serverless.",
+      "enabled": true
+    },
+    {
+      "id": "rh-ansible",
+      "name": "Ansible Automation Platform",
+      "category": "AI & Automation",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "auth": "RBAC / Account Credentials",
+      "scope": "both",
+      "rootAction": "Define org-wide automation credentials",
+      "iamAction": "Execute approved playbooks & workflows",
+      "purpose": "Creates, manages, and scales consistent infrastructure and deployment automation across hybrid environments.",
+      "enabled": true
+    },
+    {
+      "id": "rh-dev-hub",
+      "name": "Red Hat Developer Hub",
+      "category": "Portal & OS",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "auth": "Enterprise RBAC / SSO",
+      "scope": "both",
+      "rootAction": "Configure Backstage plugins & RBAC roles",
+      "iamAction": "Browse internal catalog & self-service templates",
+      "purpose": "Internal developer platform built on Backstage with OpenShift integration, enterprise RBAC, and dynamic plug-ins.",
+      "enabled": true
+    },
+    {
+      "id": "rh-sso",
+      "name": "Red Hat Single Sign-On (RH-SSO)",
+      "category": "Identity & API",
+      "url": "https://docs.redhat.com/en/documentation/red_hat_single_sign-on/7.5/html/server_developer_guide/admin_rest_api",
+      "auth": "SAML 2.0 / OpenID Connect / Admin REST API",
+      "scope": "root",
+      "rootAction": "Manage realms, IdP brokering, themes & SPIs",
+      "iamAction": "Authenticate via SSO token only (no realm admin)",
+      "purpose": "Identity provider mediating with enterprise directories and third-party IdPs, issuing OIDC/SAML tokens for apps and portals.",
+      "enabled": true
+    },
+    {
+      "id": "rh-3scale",
+      "name": "Red Hat 3scale API Management",
+      "category": "Identity & API",
+      "url": "https://docs.redhat.com/en/documentation/red_hat_3scale_api_management/2.7/html/creating_the_developer_portal/sso",
+      "auth": "RH-SSO / GitHub / Auth0 / Email",
+      "scope": "root",
+      "rootAction": "Configure signup flows, rate limits & webhooks",
+      "iamAction": "Register developer apps & read API docs",
+      "purpose": "Hosts the API Developer Portal, manages multi-service signups, API limits, email templates, and webhook integrations.",
+      "enabled": true
+    },
+    {
+      "id": "rh-rhel-podman",
+      "name": "RHEL Images & Podman Desktop",
+      "category": "Portal & OS",
+      "url": "https://developers.redhat.com/",
+      "auth": "Red Hat Developer Subscription",
+      "scope": "iam",
+      "rootAction": "Subscription entitlement allocation",
+      "iamAction": "Download free RHEL images & run local containers",
+      "purpose": "No-cost Red Hat Enterprise Linux developer images and desktop container management with Podman Desktop.",
+      "enabled": true
+    }
+  ]
+}
